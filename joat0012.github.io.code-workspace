@@ -1,0 +1,40 @@
+{
+	"folders": [
+		{
+			"name": "joat0012.github.io",
+			"path": "."
+		},
+		{
+			"name": "mahjong-assistant",
+			"path": "../mahjong-assistant"
+		},
+		{
+			"name": "najimi",
+			"path": "../najimi"
+		},
+		{
+			"name": "orenokane",
+			"path": "../orenokane"
+		},
+		{
+			"name": "pdf-reader",
+			"path": "../pdf-reader"
+		},
+		{
+			"name": "qr-code-reader",
+			"path": "../qr-code-reader"
+		},
+		{
+			"name": "Rove",
+			"path": "../Rove"
+		},
+		{
+			"name": "spirit-level",
+			"path": "../spirit-level"
+		},
+		{
+			"name": "tune-station",
+			"path": "../tune-station"
+		}
+	]
+}
